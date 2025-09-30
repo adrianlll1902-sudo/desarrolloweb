@@ -1,0 +1,212 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+strong {
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    letter-spacing: normal; 
+    word-spacing: normal;
+    display: inline;
+}
+#contenedor{
+    width: 90%;
+    border: 1px  solid gray;
+    margin: 25px auto;
+    background-image: url(Images/fondo.jpg);
+}
+#cabecera{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;
+    width: 100%;
+}
+.linea {
+    width: 90%;
+    margin: 10px auto;
+    border: 1px solid gray;
+}
+#logo {
+    height: 120px;
+    border-radius: 50%;
+}
+#Text{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color:#00aaff;
+    background:white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    display: inline-block;
+}
+.firma{
+    text-align: right;
+    margin: 5px 20px 15px 0;
+    padding: 4px 8px;
+    background: white;
+    color: black;
+    display: inline-block;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-size: 14px;
+    float: right;   
+}
+#titulo{
+    font-weight: bold;
+    text-decoration: underline;
+    font-style: italic;
+    text-align: 100px;
+}
+#subtitulo{
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: 100px;
+}
+#contenidos{
+    display: flex;
+    flex-wrap: wrap;
+    border: 4px solid black;
+    justify-content: space-around;
+    align-items: stretch;
+    padding: 30px;
+    gap: 30px;
+}
+.resaltado{
+    background-color: yellow;
+    font-weight: bold;
+    display: inline;
+    padding: 0;
+    margin: 0;
+}
+.targeta{
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 300px;
+    background-color: #e76f51;
+}
+.html{
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+    min-height: 350px;  
+    border: 3px solid gray;
+    background-color: #f9f9f9;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #ffe5d1;
+    border: 2px solid #e76f51;
+}
+.targeta2{
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 300px;
+    background-color: #0077b6;
+}
+.css{
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+    min-height: 350px;
+    border: 3px solid gray;
+    background-color: #f9f9f9;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #d1e9ff;
+    border: 2px solid #0077b6;
+}
+.targeta3{
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 300px;
+    background-color: hsl(143, 58%, 39%);
+}
+.javascript{
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+    min-height: 350px;
+    border: 3px solid gray;
+    background-color: #f9f9f9;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #e9f7d1; 
+    border: 2px solid hsl(143, 58%, 39%);
+}
+.html img{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+.css img{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+.javascript img{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+#subtitulo2{
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: 100px;
+}
+#contenidos2{
+    display: flex;
+    flex-wrap: wrap;
+    border: 4px solid black;
+    justify-content: space-around;
+    align-items: stretch;
+    padding: 30px;
+    gap: 30px;
+}
+.casa{
+    text-align: center;
+    margin: 30px 0;
+}
+.casa img{
+    width: 60%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 1);
+}
+#subtitulo3{
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: 100px;
+}
+#pie {
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-style: italic;
+}
